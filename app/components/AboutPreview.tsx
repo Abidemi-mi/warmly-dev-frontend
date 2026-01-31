@@ -13,12 +13,12 @@ const AboutPreview = () => {
       <div>
         <h2 className="text-2xl font-bold text-white mb-2"> 👋 About Me</h2>
         <p className="text-gray-200 mb-4 max-w-4xl">
-          Meet Abidemi, a self-taught and driven frontend developer with a keen
-          eye for detail and passion for crafting fast, clean, scalable, and
-          user-centric digital experiences. Through the Frontend Engineering
-          Program at Altschool Africa, I refined my skills and expertise,
-          empowering me to deliver high-quality solutions that exceed user
-          expectations.
+          Meet Abidemi, a driven, self-taught frontend developer with a sharp
+          eye for detail and a passion for building fast, clean, scalable, and
+          user-focused digital experiences. Through the Frontend Engineering
+          Program at AltSchool Africa, I honed my skills to deliver
+          high-quality, real-world solutions that don’t just meet expectations —
+          they raise the bar.
         </p>
         <Link
           to="/about"

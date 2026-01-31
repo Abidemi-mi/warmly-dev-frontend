@@ -13,7 +13,7 @@ const FeaturedProjects = ({projects, count = 4}: FeaturedProjectsProps) => {
   
   return (
     <section>
-        <h2 className="text 2xl font-bold mb-6 text-gray-200">
+        <h2 className="text-2xl font-bold mb-6 text-gray-200">
            🌟 FeaturedProjects
         </h2>
 
